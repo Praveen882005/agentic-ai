@@ -1,0 +1,9 @@
+pydantic-ai
+requests
+ddgs
+python-dotenv
+httpx
+pydantic
+openai
+fastapi
+uvicorn
