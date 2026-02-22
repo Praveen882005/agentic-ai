@@ -10,7 +10,7 @@ from tools import get_weather, search_web, send_email
 load_dotenv()
 
 # Configuration from environment
-BASE_URL = os.getenv("LM_STUDIO_BASE_URL", "http://localhost:1234/v1")
+BASE_URL = os.getenv("LM_STUDIO_BASE_URL", "http://10.83.133.112:1234/v1")
 MODEL_NAME = os.getenv("LM_STUDIO_MODEL", "qwen/qwen3-4b-2507")
 
 # Initialize OpenAI Client

@@ -39,7 +39,7 @@ Exposes the AI Agent logic as an API.
 2.  Create and activate a virtual environment:
     ```bash
     python3 -m venv venv
-    source venv/bin/activate
+    .\venv\Scripts\Activate
     ```
 3.  Install dependencies:
     ```bash
